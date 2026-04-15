@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1775630820 source:c:\users\egzamin\documents\nb(git)\kubelkowe\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<ctime>
+	<chrono>
+
